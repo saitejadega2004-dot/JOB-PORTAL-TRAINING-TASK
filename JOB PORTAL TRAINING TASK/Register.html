@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developers Designs | Register</title>
+
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="auth.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="left-panel">
+        <div class="logo">
+          <div class="auth-brand">
+            <img src="logo.png" alt="Developers Designs Logo" class="panel-logo" />
+            <h1>
+              <span class="pink">Developers</span>
+              <span class="orange">Designs</span>
+            </h1>
+          </div>
+
+          <h3>Create Your Account</h3>
+
+          <p>Web Development | UI/UX Design | Career Training</p>
+        </div>
+
+        <img
+          src="hero.png"
+          alt="Developers Designs"
+        />
+      </div>
+
+      <div class="right-panel">
+        <div class="login-box">
+          <h2>Create Account</h2>
+
+          <p>Let's get you started</p>
+
+          <form id="registerForm">
+            <div class="input-box">
+              <i class="fa-solid fa-user"></i>
+
+              <input type="text" id="fullName" placeholder="Full Name" required />
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-envelope"></i>
+
+              <input type="email" id="email" placeholder="Email Address" required />
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-phone"></i>
+
+              <input type="tel" id="mobile" placeholder="Mobile Number" maxlength="10" required />
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-lock"></i>
+
+              <input type="password" id="password" placeholder="Password" required />
+
+              <i
+                class="fa-solid fa-eye toggle-password" id="togglePassword" ></i>
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-lock"></i>
+
+              <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+
+              <i class="fa-solid fa-eye toggle-password" id="toggleConfirmPassword"></i>
+            </div>
+
+            <div class="terms">
+              <label>
+                <input type="checkbox" id="terms" required />
+
+                I agree to the
+                <span>Terms & Conditions</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn">Sign Up</button>
+          </form>
+
+          <div class="register-link">
+            Already have an account?
+
+            <a href="index.html"> Login </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
